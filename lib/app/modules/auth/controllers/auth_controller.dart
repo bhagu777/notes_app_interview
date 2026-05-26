@@ -26,6 +26,7 @@ class AuthController extends GetxController {
   }
 
   Future<void> login() async {
+    FocusScope.of(Get.context!).unfocus();
     if (!loginFormKey.currentState!.validate()) return;
 
     try {
@@ -54,6 +55,7 @@ class AuthController extends GetxController {
   }
 
   Future<void> signUp() async {
+    FocusScope.of(Get.context!).unfocus();
     if (!signupFormKey.currentState!.validate()) return;
 
     try {
